@@ -1,4 +1,4 @@
-# NexusTeam Portal (Supabase version)
+# Portal (Supabase version)
 
 ## Run it
 Keep index.html, styles.css, storage.js and app.js in one folder and open it through a
