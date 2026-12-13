@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexusTeam Portal — Team Communication & Operations</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="./styles.css" />
+  <!-- React 18, ReactDOM, Babel 7, Lucide Icons & Supabase (versions pinned) -->
+  <script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.28.4/babel.min.js"></script>
+  <script src="https://unpkg.com/lucide@1.91.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.110.0/dist/umd/supabase.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="antialiased selection:bg-indigo-100 selection:text-indigo-900">
+  <div id="root">
+    <div class="min-h-screen flex items-center justify-center p-6 bg-slate-50 text-slate-700 text-sm">
+      <div class="max-w-md w-full bg-white border border-slate-200 rounded-2xl p-6 shadow-sm space-y-2">
+        <div class="font-bold text-slate-900">Loading NexusTeam Portal...</div>
+        <p class="text-xs text-slate-500">
+          Ensure <code class="font-mono">index.html</code>, <code class="font-mono">styles.css</code>, <code class="font-mono">storage.js</code>, and <code class="font-mono">app.js</code> are all inside the same folder.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Load Supabase connection + helpers first, then main React application -->
+  <script type="text/babel" data-presets="react" src="./storage.js"></script>
+  <script type="text/babel" data-presets="react" src="./app.js"></script>
+</body>
+</html>
